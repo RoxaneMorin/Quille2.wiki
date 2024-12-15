@@ -1,1 +1,1 @@
-Welcome to the Quille2 wiki!
+So far, this Wiki is only there to credit icon creators whose work I use. I may eventually add pages explaining the projects' structures and game concepts.
