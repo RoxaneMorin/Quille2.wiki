@@ -32,6 +32,8 @@ Most were downloaded from [FlatIcon](https://www.flaticon.com/) and [Freekpik](h
   -> [MythArt](https://www.freepik.com/author/user24791284/icons)
 
   -> [IconPlace](https://www.freepik.com/author/iconplace/icons)
+
+  -> [Gravisio](https://www.flaticon.com/authors/gravisio)
   
   -> [DonieIndo](https://www.shutterstock.com/g/donieindo)
 
