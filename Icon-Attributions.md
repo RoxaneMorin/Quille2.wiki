@@ -27,6 +27,8 @@ Most were downloaded from [FlatIcon](https://www.flaticon.com/) and [Freekpik](h
 
   -> [VectorsLab](https://www.flaticon.com/authors/vectorslab)
 
+  -> [Magnific](https://www.flaticon.com/authors/magnific)
+
   -> [Fathema Khanom](https://www.flaticon.com/authors/fathema-khanom)
 
   -> [MythArt](https://www.freepik.com/author/user24791284/icons)
